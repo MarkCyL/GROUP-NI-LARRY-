@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emmanuel Duma-op - Portfolio & Moments</title>
+  <style>
+    /* --- Global Styles --- */
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #e0f7fa 0%, #b3e5fc 100%);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    h1, h2 {
+      color: #0d47a1;
+      text-align: center;
+    }
+
+    a {
+      color: #1565c0;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 85%;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px 0;
+      position: relative;
+      z-index: 10;
+    }
+
+    /* --- Header --- */
+    header {
+      background: #ffffff;
+      color: #333;
+      padding: 30px 0;
+      text-align: center;
+      border-bottom: 4px solid #1565c0;
+      position: relative;
+      z-index: 20;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      margin: 10px 0 5px;
+      font-size: 2.5em;
+      color: #1565c0;
+    }
+
+    header p {
+      font-size: 1.1em;
+      margin: 0;
+      color: #555;
+    }
+
+    header img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #1565c0;
+      margin-bottom: 10px;
+    }
+
+    /* --- Wave Design --- */
+    .wave {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      overflow: hidden;
+      line-height: 0;
+      transform: rotate(180deg);
+      z-index: 5;
+    }
+
+    .wave svg {
+      position: relative;
+      display: block;
+      width: calc(100% + 1.3px);
+      height: 100px;
+    }
+
+    .wave .shape-fill {
+      fill: #ffffff;
+    }
+
+    .wave-separator {
+      position: relative;
+      height: 100px;
+      margin-top: -4px;
+    }
+
+    /* --- Sections --- */
+    section {
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 25px;
+      margin: 25px 0;
+    }
+
+    section h2 {
+      border-bottom: 2px solid #bbdefb;
+      padding-bottom: 10px;
+      margin-bottom: 15px;
+    }
+
+    .skills-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      padding: 0;
+    }
+
+    .skills-list li {
+      background-color: #e3f2fd;
+      padding: 8px 15px;
+      border-radius: 20px;
+      font-weight: 600;
+      color: #0d47a1;
+      border: 1px solid #bbdefb;
+    }
+
+    /* --- Moments --- */
+    .moments-title {
+      text-align: center;
+      font-size: 2em;
+      color: #0d47a1;
+      margin-top: 50px;
+    }
+
+    .moment {
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+      margin: 30px auto;
+      padding: 20px;
+      max-width: 700px;
+      text-align: center;
+    }
+
+    .moment img {
+      border-radius: 12px;
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 15px;
+      border: 3px solid #64b5f6;
+    }
+
+    .caption {
+      font-size: 1.05em;
+      line-height: 1.6;
+      color: #444;
+    }
+
+    .divider {
+      border-top: 2px solid #90caf9;
+      margin: 40px auto;
+      width: 50%;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #0d47a1;
+      color: #fff;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwG8vS-YMjnmvgOvYUZsIqd7rPxZxDziBlhNVNPWDI3LhaeO-8XBwlVRZxkusB3zOpr9O33EFQl46P-PHq7YVCvBmwxtZFx2e2ZqbSZcMuVPlirwQWtcsCOfqQhUGx-c2IrqMVRCydwZu-Rm9lnkZo8gCqn7Ik8oFpg-iTCohHSmInf60/s1600/11.jpg" alt="Profile Photo">
+    <h1>EMMANUEL DUMA-OP</h1>
+    <p>Student | Aspiring Digital Content Creator</p>
+  </header>
+
+  <div class="wave-separator">
+    <div class="wave">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M985.66,92.83C906.67,72,823.7,11.86,765.48,0C723.23,28.69,681.67,110.68,628.7,130C580.4,147.28,521.84,115.65,466.28,110.88C409.73,106.1,354.9,78.34,303.67,61.94C224.23,35.53,137.58,74.36,66.82,100.41C21.5,116.29,0,130,0,130V0H1200V54.7C1109.84,15.74,1032.54,49.88,985.66,92.83Z" class="shape-fill"></path>
+      </svg>
+    </div>
+  </div>
+
+  <div class="container">
+    <section id="about">
+      <h2>💡 About Me</h2>
+      <p>Hello world, I'm Emman — a student of Davao Vision Colleges Inc., taking up a Bachelor of Science in Information Technology. I’m a man with huge dreams and strong determination to reach them.</p>
+      <p>I use my skills in video editing and graphic design. I’m also athletic and enjoy sports.</p>
+      <p>During my studies, I joined group projects that helped me improve my communication and leadership abilities.</p>
+      <p>After school, I play basketball and volleyball to relax and recharge.</p>
+      <p>My motto: <i>“Even when school gets hard, remember that God has a purpose behind every challenge.”</i></p>
+    </section>
+
+    <section id="education">
+      <h2>🎓 Education & Status</h2>
+      <p><strong>Institution:</strong> Davao Vision Colleges Inc.</p>
+      <p><strong>Course:</strong> Bachelor of Science in Information Technology</p>
+      <p><strong>Year Level:</strong> Second Year College</p>
+    </section>
+
+    <section id="skills">
+      <h2>💻 Key Skills</h2>
+      <ul class="skills-list">
+        <li>Video Editing</li>
+        <li>Graphic Design</li>
+        <li>Athletics</li>
+        <li>Communication Skills</li>
+        <li>Leadership</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>📞 Contact Information</h2>
+      <p><strong>Email:</strong> <a href="mailto:emmanueldumaop3@gmail.com">emmanueldumaop3@gmail.com</a></p>
+      <p><strong>Address:</strong> SGR Village Catalunan Grande, Davao City</p>
+    </section>
+
+    <div class="divider"></div>
+    <h2 class="moments-title">📸 My Memorable Moments</h2>
+
+    <div class="moment">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdjjmQwEMsOMenspKUUaorAMg1x0_PN66gi_zLynGMqtMAWFOJLcgJ8yrC24X9Zjzpi-8RN1TzI0QbSpsIHXb_NljWs25jkzxHF8K6zHtwm_GaPNNnQsc3UfbRlV3YKkbe2968qKDYCGNzEsp_jymjRQV-HZMY7gRYIG1draN56Q25n8c/s1600/4.jpg" alt="Family Reunion">
+      <p class="caption"><b>My Family Reunion Picture</b> – A happy family gathering with my cousins, uncles, aunts, and grandparents, filled with games, laughter, and shared memories.</p>
+    </div>
+
+    <div class="moment">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgknU1XA9my4vzomp4nuu_RNylI1GwV2gyR3X9_VtJrwpSnieUfCMOdOQpX9HLNig8GcuamwGFL6SUcOtu8LYLhmmtRBiB4bHqScKGmJkMeKvqSmss0uFheTSG_nz-_fPx2EeQqALzIqCQl2EiKslmP_9GLzKzw0D-Wui0dfRfjegj7NZA/s1600/9.jpg" alt="IT Fest Achievement">
+      <p class="caption"><b>New Achievement Unlocked</b> – During our IT Fest Day, I proudly won <b>second place</b> in volleyball! I’m thankful for my family, friends, and God for their support.</p>
+    </div>
+
+    <div class="moment">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvLt7egJKEXqiF9Oivfb2qfSA6jPCi-55cF7qGJMGhkUIMqC7vosly9HhU6YB0zAQmjuAiKCGDpoQq-xc5JfvnFlaJkYKDqAMHYhGRRYHPbtmUMx_yzvCnLvTZyUgO2kQYf9qMcILGL7ytYNIVduEplj9opn27YLEMye0UcPQkyj6S0Ko/s1600/2.jpg" alt="Grandmother's Birthday">
+      <p class="caption"><b>My Grandmother’s Birthday</b> – A heartwarming family reunion where we celebrated my grandmother’s birthday, shared laughter, and made unforgettable memories.</p>
+    </div>
+
+    <div class="moment">
+      <img src="https://

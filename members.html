@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group Members | Davao Vision Colleges</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: "Arial", sans-serif;
+        color: #333;
+        background-color: #f9fafc;
+        scroll-behavior: smooth;
+    }
+
+    /* Header */
+    header {
+        background-color: #1e3a8a;
+        color: white;
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+        box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        border-bottom: 3px solid #d4af37; /* gold accent */
+    }
+
+    .nav-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 1rem 2rem;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-size: 1.6rem;
+        font-weight: bold;
+        letter-spacing: 1px;
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 1.5rem;
+        list-style: none;
+    }
+
+    .nav-links a {
+        color: white;
+        text-decoration: none;
+        font-weight: 500;
+        position: relative;
+    }
+
+    .nav-links a::after {
+        content: "";
+        position: absolute;
+        bottom: -3px;
+        left: 0;
+        width: 0%;
+        height: 2px;
+        background: #d4af37; /* gold hover underline */
+        transition: width 0.3s;
+    }
+
+    .nav-links a:hover::after {
+        width: 100%;
+    }
+
+    /* Section */
+    section {
+        padding: 8rem 1rem 5rem;
+    }
+
+    .section-title {
+        text-align: center;
+        font-size: 2.2rem;
+        margin-bottom: 2.5rem;
+        color: #1e3a8a;
+        position: relative;
+    }
+
+    .section-title::after {
+        content: "";
+        width: 60px;
+        height: 4px;
+        background: #d4af37;
+        position: absolute;
+        bottom: -10px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    /* Members Grid */
+    .members-grid {
+        max-width: 1100px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 2rem;
+    }
+
+    .member-card {
+        background: white;
+        border-radius: 10px;
+        padding: 2rem;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transition: transform 0.3s, border-color 0.3s;
+        border-top: 5px solid transparent;
+    }
+
+    .member-card:hover {
+        transform: translateY(-5px);
+        border-top-color: #ef4444; /* red accent on hover */
+    }
+
+    .member-photo {
+        width: 140px;
+        height: 140px;
+        background: #e5e7eb;
+        border-radius: 50%;
+        margin: 0 auto 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+        color: #1e3a8a;
+        font-weight: bold;
+    }
+
+    .button-group {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+        margin-top: 1rem;
+    }
+
+    .btn {
+        background: #60a5fa;
+        color: white;
+        text-decoration: none;
+        padding: 0.8rem 1.5rem;
+        border-radius: 5px;
+        margin: 0.3rem;
+        transition: background 0.3s, transform 0.3s, box-shadow 0.3s;
+        display: inline-block;
+    }
+
+    .btn:hover {
+        background: #3b82f6;
+        transform: translateY(-2px);
+        box-shadow: 0 0 10px #d4af37; /* gold glow hover */
+    }
+
+    /* Footer */
+    footer {
+        background: #1e3a8a;
+        color: white;
+        text-align: center;
+        padding: 1rem;
+        border-top: 3px solid #ef4444; /* red accent */
+        margin-top: 2rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+        .section-title {
+            font-size: 1.8rem;
+        }
+        .btn {
+            padding: 0.6rem 1.2rem;
+        }
+        .nav-links {
+            gap: 1rem;
+        }
+    }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="nav-container">
+        <div class="logo">DAVAO VISION COLLEGE</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html">About</a></li>
+            <li><a href="department.html">Programs</a></li>
+         
+        </ul>
+    </div>
+</header>
+
+<!-- Members -->
+<section id="members">
+    <h2 class="section-title">Our Group Members</h2>
+    <div class="members-grid">
+        <!-- Member Cards (9 total) -->
+        <div class="member-card">
+  <div class="member-photo">
+    <a href="profile/arietapfpt.jpg" target="_blank">
+      <img src="profile/arietapfpt.jpg" 
+           alt="Alexander Arrieta" 
+           class="profile-pic" 
+           style="width: 140px; height: 140px; border-radius: 50%; object-fit: cover;">
+    </a>
+  </div>
+
+  <h3>Arrieta, Alexander</h3>
+  <p>Leader, Back-end</p>
+
+  <div class="button-group">
+    <a href="arrieta.html" class="btn">View Portfolio</a>
+    <a href="arrieta.html" class="btn">View Blog</a>
+  </div>
+</div>
+
+
+        <div class="member-card">
+  <div class="member-photo">
+    <a href="https://jenalyn.netlify.app/assets/img/profile.jpeg" target="_blank">
+      <img src="https://jenalyn.netlify.app/assets/img/profile.jpeg" 
+           alt="Jenalyn Taguibalos" 
+           class="profile-pic" 
+           style="width: 140px; height: 140px; border-radius: 50%; object-fit: cover;">
+    </a>
+  </div>
+
+  <h3>Taguibalos, Jenalyn</h3>
+  <p>Member, Back-end</p>
+
+  <div class="button-group">
+    <a href="taguibalos-portfolio.html" class="btn">View Portfolio</a>
+    <a href="taguibalos-blog.html" class="btn">View Blog</a>
+  </div>
+</div>
+
+
+        <div class="member-card">
+  <div class="member-photo">
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwG8vS-YMjnmvgOvYUZsIqd7rPxZxDziBlhNVNPWDI3LhaeO-8XBwlVRZxkusB3zOpr9O33EFQl46P-PHq7YVCvBmwxtZFx2e2ZqbSZcMuVPlirwQWtcsCOfqQhUGx-c2IrqMVRCydwZu-Rm9lnkZo8gCqn7Ik8oFpg-iTCohHSmInf60/s1600/11.jpg" target="_blank">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwG8vS-YMjnmvgOvYUZsIqd7rPxZxDziBlhNVNPWDI3LhaeO-8XBwlVRZxkusB3zOpr9O33EFQl46P-PHq7YVCvBmwxtZFx2e2ZqbSZcMuVPlirwQWtcsCOfqQhUGx-c2IrqMVRCydwZu-Rm9lnkZo8gCqn7Ik8oFpg-iTCohHSmInf60/s1600/11.jpg" 
+           alt="Profile Photo" 
+           style="width:100%; border-radius:8px;">
+    </a>
+  </div>
+
+  <h3>Dumaop, Emman</h3>
+  <p>Member, Backend</p>
+  <div class="button-group">
+    <a href="dumaop-portfolio.html" class="btn">View Portfolio</a>
+    <a href="dumaop-blog.html" class="btn">View Blog</a>
+  </div>
+</div>
+
+<div class="member-card">
+  <div class="member-photo">
+    <a href="Lerio/images/MarkCy.jpg" target="_blank">
+      <img src="Lerio/images/MarkCy.jpg" 
+           alt="Mark Lerio" 
+           class="profile-pic" 
+           style="width: 140px; height: 140px; border-radius: 50%; object-fit: cover;">
+    </a>
+  </div>
+
+  <h3>Lerio, Mark</h3>
+  <p>Member, Back-end</p>
+
+  <div class="button-group">
+    <a href="Lerio/main.html" class="btn">View Portfolio</a>
+    <a href="Lerio/Blog.html" class="btn">View Blog</a>
+  </div>
+</div>
+
+
+       <div class="member-card">
+  <div class="member-photo">
+    <a href="https://blogger.googleusercontent.com/img/a/AVvXsEj_yMeaJgPe5aI6U_Do0OylHBt14GdXIafGnhTY__eVLByhohiHnVdyeTe7yK2CODjzrTPxMUQ0vi_ilTFM1cOQNYoENks3-0Ywk2TeR2jxaz9OCx830yIw_93_ibOgtHDo9oAKRaMJ2v4avznhWRxGGfY9qSD5dML-VDw5jCCAs_3A5WxnlkRQTSIUEG-s" target="_blank">
+      <img src="https://blogger.googleusercontent.com/img/a/AVvXsEj_yMeaJgPe5aI6U_Do0OylHBt14GdXIafGnhTY__eVLByhohiHnVdyeTe7yK2CODjzrTPxMUQ0vi_ilTFM1cOQNYoENks3-0Ywk2TeR2jxaz9OCx830yIw_93_ibOgtHDo9oAKRaMJ2v4avznhWRxGGfY9qSD5dML-VDw5jCCAs_3A5WxnlkRQTSIUEG-s"
+           alt="Larry Maravilla"
+           class="profile-pic"
+           style="width: 140px; height: 140px; border-radius: 50%; object-fit: cover;">
+    </a>
+  </div>
+  <h3>Larry Maravilla</h3>
+  <p>Member, Front-End</p>
+  <div class="button-group">
+    <a href="maravilla-portfolio.html" class="btn">View Portfolio</a>
+    <a href="maravilla-blog.html" class="btn">View Blog</a>
+  </div>
+</div>
+
+
+    <div class="member-card">
+  <div class="member-photo">
+    <a href="profile/Ali.jpg" target="_blank">
+      <img src="profile/Ali.jpg" alt="Rhea Ali" 
+           class="profile-pic" 
+           style="width: 140px; height: 140px; border-radius: 50%; object-fit: cover;">
+    </a>
+  </div>
+
+  <h3>Ali, Rhea</h3>
+  <p>Member, Front-end</p>
+
+  <div class="button-group">
+    <a href="ali-portfolio.html" class="btn">View Portfolio</a>
+    <a href="ali-blog.html" class="btn">View Blog</a>
+  </div>
+</div>
+
+        <div class="member-card">
+  <div class="member-photo">
+    <a href="https://i.ibb.co/sJCFss5C/IMG-20250918-143514-460.jpg" target="_blank">
+      <img src="https://i.ibb.co/sJCFss5C/IMG-20250918-143514-460.jpg"
+           alt="Mark photo"
+           class="profile-pic"
+           style="width: 140px; height: 140px; border-radius: 50%; object-fit: cover;">
+    </a>
+  </div>
+  <h3>Awe, Rhacken</h3>
+  <p>Member, Front-end</p>
+  <div class="button-group">
+    <a href="awe-portfolio.html" class="btn">View Portfolio</a>
+    <a href="awe-blog.html" class="btn">View Blog</a>
+  </div>
+</div>
+
+
+       <div class="member-card">
+  <div class="member-photo">
+    <a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJ8bxDzX72geE5xHFw64zY0H82phhboCF43rv4coMBHty2VjadfEsERltsK5Y8NIXJOVOUlX2d5ykzbbU6gv798nr2meJ9AMqts-cJzm3J-VqdJzJB_7GVjCuKJaGkgncIY90sNM6m72NkeNpziYN9-ElaLEyFo_2FsJIECaWIMoSs1t4/s1600/jurey.jpg" target="_blank">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJ8bxDzX72geE5xHFw64zY0H82phhboCF43rv4coMBHty2VjadfEsERltsK5Y8NIXJOVOUlX2d5ykzbbU6gv798nr2meJ9AMqts-cJzm3J-VqdJzJB_7GVjCuKJaGkgncIY90sNM6m72NkeNpziYN9-ElaLEyFo_2FsJIECaWIMoSs1t4/s1600/jurey.jpg" 
+           alt="Jurey solo pic" 
+           class="profile-pic" 
+           style="width: 140px; height: 140px; border-radius: 50%; object-fit: cover;">
+    </a>
+  </div>
+
+  <h3>Cal, Jurey Alvin</h3>
+  <p>Member, Back-end</p>
+
+  <div class="button-group">
+    <a href="cal-portfolio.html" class="btn">View Portfolio</a>
+    <a href="cal-blog.html" class="btn">View Blog</a>
+  </div>
+</div>
+
+
+        <div class="member-card">
+  <div class="member-photo">
+    <a href="https://blogger.googleusercontent.com/img/a/AVvXsEhnTjBMUsYK3nyJYPAWRRpx-nisOrSwe-MeglxRFkZXroB-DD_PVAjwj_X4JcSQAE9cMGc-JxRCFgd3mz0xY-XU-C1p8uu25tWVLE5E79k8VMF0RpHu3A2bjxReFG1YB4_Gr-7z3S3iJPFwshjq8Xk33fO0CjHm889qyHnmjY_9VtbZhUN2uPwRFIkDfRhr" target="_blank">
+      <img src="https://blogger.googleusercontent.com/img/a/AVvXsEhnTjBMUsYK3nyJYPAWRRpx-nisOrSwe-MeglxRFkZXroB-DD_PVAjwj_X4JcSQAE9cMGc-JxRCFgd3mz0xY-XU-C1p8uu25tWVLE5E79k8VMF0RpHu3A2bjxReFG1YB4_Gr-7z3S3iJPFwshjq8Xk33fO0CjHm889qyHnmjY_9VtbZhUN2uPwRFIkDfRhr" 
+           alt="Heide D. Mecono" 
+           style="width:100%; border-radius:8px;">
+    </a>
+  </div>
+
+  <h3>Mecono. Heide</h3>
+  <p>Member, Frontend</p>
+  <div class="button-group">
+    <a href="mecono-portfolio.html" class="btn">View Portfolio</a>
+    <a href="mecono-blog.html" class="btn">View Blog</a>
+  </div>
+</div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>2025 Davao Vision Colleges. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,271 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alexander Arrieta - Portfolio & Moments</title>
+  <style>
+    /* --- Global Styles --- */
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      /* Updated: Blue Gradient Background */
+      background: linear-gradient(135deg, #e0f7fa 0%, #b3e5fc 100%);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    h1, h2 {
+      color: #0d47a1; /* Darker blue for headings */
+      text-align: center;
+    }
+
+    a {
+      color: #1565c0; /* Medium blue for links */
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 85%;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 20px 0;
+      position: relative; /* For the wave design */
+      z-index: 10;
+    }
+
+    /* --- Header --- */
+    header {
+      background: #ffffff;
+      color: #333;
+      padding: 30px 0;
+      text-align: center;
+      border-bottom: 4px solid #1565c0; /* Updated: Accent color */
+      position: relative;
+      z-index: 20;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    header h1 {
+      margin: 10px 0 5px;
+      font-size: 2.5em;
+      color: #1565c0; /* Updated: Accent color */
+    }
+
+    header p {
+      font-size: 1.1em;
+      margin: 0;
+      color: #555;
+    }
+
+    .profile-pic {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 5px solid #1565c0; /* Updated: Accent color */
+      margin-bottom: 10px;
+    }
+
+    /* --- Wave Design (New Feature) --- */
+    .wave {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        overflow: hidden;
+        line-height: 0;
+        transform: rotate(180deg);
+        z-index: 5; /* Below content but above background */
+    }
+
+    .wave svg {
+        position: relative;
+        display: block;
+        width: calc(100% + 1.3px);
+        height: 100px; /* Adjust wave height */
+    }
+
+    .wave .shape-fill {
+        fill: #ffffff; /* Color of the wave (matches section background) */
+    }
+    
+    /* Apply wave just above the main content to separate header */
+    .wave-separator {
+        position: relative;
+        height: 100px; /* Space for the wave */
+        margin-top: -4px; /* Align with header border */
+    }
+
+
+    /* --- Sections --- */
+    section {
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 25px;
+      margin: 25px 0;
+    }
+
+    section h2 {
+      border-bottom: 2px solid #bbdefb; /* Lighter blue separator */
+      padding-bottom: 10px;
+      margin-bottom: 15px;
+    }
+
+    .skills-list {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      padding: 0;
+    }
+
+    .skills-list li {
+      background-color: #e3f2fd; /* Very light blue for skill tags */
+      padding: 8px 15px;
+      border-radius: 20px;
+      font-weight: 600;
+      color: #0d47a1;
+      border: 1px solid #bbdefb;
+    }
+
+    /* --- Moments Section --- */
+    .moments-title {
+      text-align: center;
+      font-size: 2em;
+      color: #0d47a1;
+      margin-top: 50px;
+    }
+
+    .moment {
+      background: #ffffff; /* Keep moments light */
+      border-radius: 16px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15); /* Slightly stronger shadow */
+      margin: 30px auto;
+      padding: 20px;
+      max-width: 700px;
+      text-align: center;
+    }
+
+    .moment img {
+      border-radius: 12px;
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 15px;
+      border: 3px solid #64b5f6; /* Subtle blue border on images */
+    }
+
+    .caption {
+      font-size: 1.05em;
+      line-height: 1.6;
+      color: #444;
+    }
+
+    .divider {
+      border-top: 2px solid #90caf9; /* Blue divider */
+      margin: 40px auto;
+      width: 50%;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #0d47a1; /* Dark blue footer */
+      color: #fff;
+      margin-top: 50px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="profile/arietapfpt.jpg" alt="Alexander Arrieta Profile Picture" class="profile-pic" />
+    <h1>ALEXANDER ARRIETA</h1>
+    <p>Student | Aspiring Digital Content Creator</p>
+  </header>
+  
+  <div class="wave-separator">
+    <div class="wave">
+        <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M985.66,92.83C906.67,72,823.7,11.86,765.48,0,723.23,28.69,681.67,110.68,628.7,130,580.4,147.28,521.84,115.65,466.28,110.88,409.73,106.1,354.9,78.34,303.67,61.94,224.23,35.53,137.58,74.36,66.82,100.41,21.5,116.29,0,130,0,130V0H1200V54.7C1109.84,15.74,1032.54,49.88,985.66,92.83Z" class="shape-fill"></path>
+        </svg>
+    </div>
+  </div>
+
+
+  <div class="container">
+
+    <section id="about">
+      <h2>💙 About Me</h2>
+      <p>Hello world, I'm Alex -- a student of Davao Vision Colleges Inc., taking up a Bachelor of Science in Information Technology. I'm a man with huge dreams and strong determination to reach them.</p>
+      <p>I use my skills in video editing, animation, and graphic design. I'm also a game developer and digital content creator.</p>
+      <p>During my studies, I actively joined group projects that helped me improve my communication skills and leadership abilities.</p>
+      <p>My motto: <i>"Be humble because God is always preparing your future to be part of His plan."</i></p>
+    </section>
+
+    <section id="education">
+      <h2>🎓 Education & Status</h2>
+      <p><strong>Institution:</strong> Davao Vision Colleges Inc.</p>
+      <p><strong>Course:</strong> Bachelor of Science in Information Technology</p>
+      <p><strong>Year Level:</strong> Second Year College</p>
+    </section>
+
+    <section id="skills">
+      <h2>🛠️ Key Skills</h2>
+      <ul class="skills-list">
+        <li>Video Editing</li>
+        <li>Animation</li>
+        <li>Graphic Design</li>
+        <li>Game Development</li>
+        <li>Digital Content Creation</li>
+        <li>Communication Skills</li>
+        <li>Leadership</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>📧 Contact Information</h2>
+      <p><strong>Email:</strong> <a href="mailto:ADDIEARRIETA@GMAIL.COM">ADDIEARRIETA@GMAIL.COM</a></p>
+      <p><strong>Address:</strong> Saavedra St., Catalunan Grande, Davao City</p>
+    </section>
+
+    <div class="divider"></div>
+
+    <h2 class="moments-title">🌟 My Memorable Moments 🌟</h2>
+
+    <div class="moment">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgwVPJDiOvNuEisWpR82Tm9Ws2rFK4B3SBBgaL3mLYoklm5cVxDd-1YJNNIlYqOoyb54JVsPRV8ORBs7aUbu-jR2xbmNldC94k6_Hz_tAX2Amun_Iku_c1KdgUd1ciPQ8iuZrWEXSDk3jP-KaSFS23KpBU9ecgh8U_eptkRprK-RIRGdBUua-lk7pmHHZA/s4160/IMG20240529070625.jpg" alt="Graduation Day" />
+      <p class="caption"><b>Graduation Ceremony</b> – A happy family celebrating my graduation day at Jesus J. Soriano National High School. My parents were very proud because I finally finished high school. After the event, we went to a restaurant to celebrate together.</p>
+    </div>
+
+    <div class="moment">
+      <img src="profile/arrietaachievement.jpg" />
+      <p class="caption"><b>New Achievement Unlocked</b> – During our IT Fest Day, we showcased our different talents. I proudly won <b>first place</b> in the written essay competition! I'm so proud of myself and thankful for my friends, family, and God for their support.</p>
+    </div>
+
+    <div class="moment">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiSyXee5jX4ovP9q-0xJ5IHkAVvrNHc3nwoa4q9x6veHX8ykQc3ospyrIhU-C0XMJnstGOtlNUrVgOp9FBOz-Q65OkHGrhdeWKCEXJri3RDpRO0Gnqonz2A6j3-R7lbabfQYWpbOLs1vFQjdLCJNISRt5qbHS1Vok77EbUfSwQ06yLRXJSqCZDB969gr3c/s3264/IMG20241222163538.jpg" alt="Family Church Day" />
+      <p class="caption"><b>Family Church Day</b> – We gathered as a family to serve God, sing praises, and worship together. I believe God provides for all our needs -- so always stay humble and faithful because He listens to every prayer.</p>
+    </div>
+
+    <div class="moment">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjNgus7D3nJbW6HLAyr3t9-wnYNh42TpqvMZnpWIWZrHmT4PKg4DTsoHkY0kn_F9caoi2CGtqFyQXlLR966KMeey1uuW6qyoTQZX3dWheUZ4oXmfkm-Zi5NhIrpCVsu0nEliM_1ugJOoxQjgdUPG0e7EqioYH_bxmJUBrWtWyZmRH5h9nTC_IMLKORK38/s4096/IMG_20250514_184022.jpg" alt="Adorable Dog" />
+      <p class="caption"><b>The Adorable Dog I've Ever Seen</b> – This cute little dog belongs to my classmate. I borrowed it for a while because it's so tiny and adorable! I really love dogs, and I hope someday I can have one as cute as this.</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2025 Alexander Arrieta | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

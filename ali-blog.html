@@ -1,0 +1,279 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Portfolio - Rhea A. Ali | BSIT Student</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* Body background with image */
+    body {
+      background-image: url("c:\Users\alirh\OneDrive\Desktop\project-folder\439422172_1418799655415010_5520441294246418489_n.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: white;
+      line-height: 1.8;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Overlay to make text readable */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.6);
+      z-index: -1;
+    }
+
+    /* Navigation Bar */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: rgba(0,0,0,0.6);
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px;
+      z-index: 1000;
+      backdrop-filter: blur(10px);
+    }
+
+    nav a {
+      color: #bde0fe;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #00c3ff;
+      transform: scale(1.1);
+    }
+
+    header {
+      text-align: center;
+      padding: 120px 20px 50px;
+    }
+
+    header img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 3px solid #00c3ff;
+      box-shadow: 0px 0px 15px #00c3ff;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    header h1 {
+      margin-top: 15px;
+      font-size: 2.3em;
+      animation: fadeIn 2s ease-in;
+    }
+
+    header h3 {
+      font-weight: 400;
+      color: #bde0fe;
+      animation: fadeIn 3s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .container {
+      max-width: 950px;
+      margin: 40px auto;
+      padding: 30px;
+      background-color: rgba(0, 0, 0, 0.5);
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.4);
+      animation: fadeIn 2s ease;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      color: #00c3ff;
+      margin-bottom: 10px;
+      border-bottom: 2px solid #00c3ff;
+      display: inline-block;
+      padding-bottom: 5px;
+      animation: fadeIn 1.5s ease;
+    }
+
+    p {
+      margin-top: 10px;
+      font-size: 1.05em;
+      animation: fadeIn 1.8s ease;
+    }
+
+    img {
+      width: 100%;
+      max-width: 420px;
+      border-radius: 10px;
+      margin: 15px auto;
+      display: block;
+      box-shadow: 0px 0px 10px rgba(0,0,0,0.5);
+    }
+
+    /* Slideshow Styles */
+    .slideshow-container {
+      position: relative;
+      max-width: 500px;
+      margin: 20px auto;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    }
+
+    .slide {
+      display: none;
+      width: 100%;
+      height: auto;
+    }
+
+    .fade {
+      animation: fadeEffect 2s ease-in-out;
+    }
+
+    @keyframes fadeEffect {
+      from { opacity: 0.4; }
+      to { opacity: 1; }
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: rgba(0,0,0,0.6);
+      font-size: 0.9em;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      header img {
+        width: 100px;
+        height: 100px;
+      }
+      header h1 {
+        font-size: 1.8em;
+      }
+      nav {
+        gap: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#course">Course</a>
+    <a href="#activities">Activities</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Header -->
+  <header id="home">
+    <img src="profile/Ali.jpg">
+    <h1>Rhea A. Ali</h1>
+    <h3>BSIT Student | Davao Vision College</h3>
+  </header>
+
+  <!-- Container -->
+  <div class="container" id="about">
+    <section>
+      <h2>About the HTML Course</h2>
+      <p>
+        HTML stands for <strong>HyperText Markup Language</strong>. 
+        It is the foundation of every website. 
+        As a BSIT student, I use HTML to create web structures, design layouts, and add content to web pages.
+      </p>
+      <img src="https://thvnext.bing.com/th/id/OIP.wVbymUSb5UJZIqR3b64fAQHaHa?w=194&h=194&c=7&r=0&o=7&cb=12&dpr=1.6&pid=1.7&rm=3" alt="HTML Coding Example">
+    </section>
+
+    <section id="course">
+      <h2>Learning HTML in BSIT</h2>
+      <p>
+        HTML is an important part of the BSIT course. It helps us understand how web pages are built and teaches us to code in a creative and organized way. 
+        We design web projects that combine both logic and art.
+      </p>
+      <img src="https://media.istockphoto.com/photos/female-student-learning-coding-in-school-picture-id866563942?b=1&k=20&m=866563942&s=170667a&w=0&h=dvMyoSTM38HySo7928YY6op0LEoKwUddo1xVekqpuUw=" alt="Learning HTML">
+    </section>
+
+    <section id="activities">
+      <h2>My HTML Activities & Projects</h2>
+      <p>
+        Here are some examples of what we do in HTML — coding, designing, and creating web pages.  
+        Below is a slideshow of my HTML projects and designs.
+      </p>
+
+       <img src="profile/htmlactivities.jpg"
+      
+
+      <p>
+        These activities helped me develop both technical and creative skills in web development.
+      </p>
+    </section>
+
+    <section>
+      <h2>Importance of HTML</h2>
+      <p>
+        HTML is the backbone of web development. It provides the structure that allows websites to function properly.  
+        Without HTML, online platforms, portfolios, and e-learning systems wouldn’t exist.
+      </p>
+      <img src="https://tse4.mm.bing.net/th/id/OIP.7Sups_zJg6Cj3kmP8QmYggHaE8?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3" alt="HTML Web Structure">
+    </section>
+
+    <section>
+      <h2>BSIT Course Information</h2>
+      <p>
+        The <strong>Bachelor of Science in Information Technology (BSIT)</strong> program at 
+        <strong>Davao Vision College</strong> prepares students to be skilled in software development, 
+        multimedia, and system design. HTML is one of the key skills we learn to start our journey in web development.
+      </p>
+      <img src="https://thvnext.bing.com/th/id/OIP.GKS9kuhFXD-Pkp0YfONLFAHaEL?w=285&h=180&c=7&r=0&o=7&cb=12&dpr=1.6&pid=1.7&rm=3" alt="BSIT Course Learning">
+    </section>
+
+  </div>
+
+  <!-- JavaScript for slideshow -->
+  <script>
+    let slideIndex = 0;
+    showSlides();
+    function showSlides() {
+      let slides = document.getElementsByClassName("slide");
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.display = "none";
+      }
+      slideIndex++;
+      if (slideIndex > slides.length) { slideIndex = 1; }
+      slides[slideIndex - 1].style.display = "block";
+      setTimeout(showSlides, 3000); // Change image every 3 seconds
+    }
+  </script>
+
+</body>
+</html>
